@@ -466,8 +466,8 @@ button{font:inherit}
 .sec>.sec-bg.pj-bg{opacity:.3!important;filter:blur(3px);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
 
 /* ---------- THEMES: brand pattern across the whole page, light mode ---------- */
-:root{--pat:url(img/pattern-dark-v3.webp)}
-body{background:var(--pat) top center/1920px auto repeat,var(--bg)}
+:root{--pat:url(img/pattern-dark-v4.webp);--pat-size:5000px}
+body{background:var(--pat) top center/var(--pat-size) auto repeat,var(--bg)}
 .lang-btn{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:48px;height:48px;margin-left:clamp(12px,1.4vw,24px);background:var(--surface);border:1px solid var(--line);border-radius:10px;color:#fff;font-size:15px;font-weight:600;letter-spacing:.04em;text-decoration:none;transition:border-color .2s}
 .lang-btn:hover{border-color:#fff}
 .site-header .lang-btn+.theme-btn{margin-left:-12px!important}
@@ -484,7 +484,7 @@ body{background:var(--pat) top center/1920px auto repeat,var(--bg)}
 }
 :root[data-theme="light"]{
   color-scheme:light;
-  --pat:url(img/pattern-light-v3.webp);
+  --pat:url(img/pattern-light-v3.webp); --pat-size:1920px;
   --bg:#ffffff; --ink:#151515; --ink2:#1c1c1c; --mute:#5e5e5e;
   --line:#cfcfcf; --line-soft:rgba(0,0,0,.13);
   --surface:rgba(46,49,52,.88); --card:rgba(46,49,52,.82);
